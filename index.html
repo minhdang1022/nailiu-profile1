@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Trang web đầu tay của tôi</title>
+  <style>
+    body {
+      background-color: lightblue; /* Thay đổi màu nền [cite: 38, 44] */
+      font-family: Arial, sans-serif; /* Đổi kiểu chữ [cite: 38] */
+      color: #333; /* Màu chữ chính */
+      line-height: 1.6;
+      padding: 20px;
+    }
+    h1 {
+      color: darkblue; /* Đổi màu tiêu đề chính [cite: 44] */
+      text-align: center; /* Đưa tiêu đề ra giữa */
+    }
+    form {
+      background: rgba(255, 255, 255, 0.5);
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    input[type="text"], textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: darkblue;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: navy;
+    }
+    img {
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+      max-width: 200px;
+    }
+  </style>
+</head>
+<body>
+    <h1>Chào mừng bạn đến với căn phòng nhỏ của Nailiu</h1>
+    
+    <form action="https://formspree.io/f/meedpvnk" method="POST">
+        <p><strong>Bạn tên là gì?</strong></p>
+        <input type="text" name="ho-ten" placeholder="Nhập tên của bạn..." required>
+
+        <p>Bạn đang học lớp mấy?</p>
+        <input type="text" name="lop" placeholder="Nhập lớp của bạn...">
+
+        <p>Bạn có đam mê gì đặc biệt không?</p>
+        <textarea name="dam-me" rows="3" placeholder="Chia sẻ đam mê của bạn..."></textarea>
+
+        <p>Top 3 tuyển thủ bạn yêu thích nhất:</p>
+        <input type="text" name="tuyen-thu-1" placeholder="Tuyển thủ 1" style="margin-bottom: 5px;">
+        <input type="text" name="tuyen-thu-2" placeholder="Tuyển thủ 2" style="margin-bottom: 5px;">
+        <input type="text" name="tuyen-thu-3" placeholder="Tuyển thủ 3">
+
+        <button type="submit">Gửi câu trả lời cho Nailiu</button>
+    </form>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgdiiPi3jEp2O6WoLasIH5guhdK02tWYvDWg&s" alt="Nailiu">
+</body>
+</html>
